@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laxmi Sharma | Data Analyst</title>
+<meta name="description" content="Portfolio of Laxmi Sharma, an aspiring Data Analyst learning Python, SQL, machine learning and AI.">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B1120;--bg2:#111827;--blue:#3B82F6;--purple:#8B5CF6;--text:#F9FAFB;--muted:#9CA3AF;--pad:clamp(20px,4vw,56px);--sec:clamp(80px,12vw,160px);color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:400 1rem/1.6 "Inter Tight",Helvetica,Arial,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.link{background:linear-gradient(var(--blue),var(--blue)) 0 100%/0 1px no-repeat;transition:background-size .3s}
+.link:hover,.link:focus-visible{background-size:100% 1px}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.wrap{max-width:calc(1280px + var(--pad)*2);margin:auto;padding-inline:var(--pad)}
+h1,h2,h3{font-weight:500;letter-spacing:-.03em;line-height:1.05}
+h2{font-size:clamp(2rem,4.5vw,3.5rem);margin-bottom:32px}
+p{max-width:68ch}.muted{color:var(--muted)}
+section{scroll-margin-top:16px}
+.sec{padding-block:var(--sec)}.alt{background:var(--bg2)}
+header{display:grid;grid-template-columns:1fr 1fr 1fr;align-items:start;padding-block:24px;font-size:.875rem}
+header nav{display:flex;flex-direction:column;align-items:flex-start;line-height:1.5}
+.brand{font-weight:700}.top-contact{justify-self:end}
+#menu{display:none}
+.hero{padding-block:clamp(40px,8vw,104px) 48px}
+h1{font-size:clamp(3.5rem,11vw,9rem);letter-spacing:-.045em;line-height:.95;margin-bottom:32px}
+.role{font-size:1.25rem}
+.strip{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}
+.strip svg{width:100%;height:clamp(150px,18vw,260px);background:var(--bg2)}
+.statement{font-size:clamp(1.6rem,3.5vw,3rem);letter-spacing:-.025em;line-height:1.2;text-align:center;max-width:26ch;margin:auto}
+.cols{display:grid;grid-template-columns:7fr 5fr;gap:clamp(32px,8vw,128px);align-items:start}
+.cols p+p{margin-top:16px}
+.photo{aspect-ratio:4/5;border-radius:16px;overflow:hidden;background:var(--bg)}
+.photo img{width:100%;height:100%;display:block;object-fit:cover;object-position:center 20%}
+.skill{display:grid;grid-template-columns:1fr 1.5fr 1fr;gap:24px;padding-block:32px;border-top:1px solid #1f2937}
+.skill h3{font-size:1.5rem}
+.stage{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;list-style:none;font-size:.75rem;color:var(--muted);align-self:start}
+.stage li{border-top:3px solid #374151;padding-top:8px}
+.stage li[aria-current]{border-color:var(--blue);color:var(--text)}
+.project{position:relative;min-height:68vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:64px var(--pad);overflow:hidden;border-bottom:4px solid var(--bg)}
+.project>svg{position:absolute;inset:0;width:100%;height:100%;transition:transform .6s}
+.project:hover>svg{transform:scale(1.03)}
+.project::after{content:"";position:absolute;inset:0;background:rgba(11,17,32,.72)}
+.project>div{position:relative;z-index:1;width:100%;display:flex;flex-direction:column;align-items:center}
+.project h3{font-size:clamp(2rem,6vw,5rem);max-width:16ch;margin-block:12px}
+.tag{font-size:.875rem;color:var(--muted)}
+button{font:500 1rem "Inter Tight",Helvetica,Arial,sans-serif;background:var(--blue);color:var(--bg);border:0;padding:0 24px;min-height:48px;cursor:pointer}
+.project button{margin-top:24px}
+.more{display:grid;grid-template-rows:0fr;visibility:hidden;transition:.4s;width:100%;max-width:640px}
+.more>div{overflow:hidden}.more p{padding-top:16px}
+.open .more{grid-template-rows:1fr;visibility:visible}
+.interests{columns:2;column-gap:64px;list-style:none}
+.interests li{break-inside:avoid;padding-block:16px;border-top:1px solid #1f2937}
+.mail{display:block;font-size:clamp(1.25rem,5.5vw,4.5rem);font-weight:500;letter-spacing:-.035em;overflow-wrap:anywhere;margin-bottom:24px}
+.social{display:flex;flex-wrap:wrap;gap:8px 32px;margin-top:48px}
+.social a,.social span{min-height:44px;display:inline-flex;align-items:center}
+footer{padding-block:32px;color:var(--muted);font-size:.875rem}
+@media(max-width:760px){
+header{grid-template-columns:1fr auto;align-items:center}
+#menu{display:block;background:none;color:var(--text);position:relative;z-index:3}
+.top-contact{display:none}
+header nav{display:none;position:fixed;inset:0;background:var(--bg);z-index:2;justify-content:center;padding:var(--pad);font-size:2.5rem;overflow:auto}
+header nav.show{display:flex}
+header nav a{padding-block:8px}
+.strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory}
+.strip svg{flex:0 0 68%;height:220px;scroll-snap-align:start}
+.cols,.skill{grid-template-columns:1fr}
+.interests{columns:1}
+.project{min-height:70vh}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="scatter" viewBox="0 0 200 240" preserveAspectRatio="xMidYMid slice"><g fill="#3B82F6"><circle cx="30" cy="190" r="5"/><circle cx="52" cy="170" r="4"/><circle cx="66" cy="182" r="6"/><circle cx="80" cy="141" r="4"/><circle cx="98" cy="150" r="5"/><circle cx="110" cy="112" r="6"/><circle cx="131" cy="121" r="4"/><circle cx="146" cy="83" r="5"/><circle cx="168" cy="66" r="6"/></g><path d="M20 205L180 55" stroke="#8B5CF6" stroke-width="2"/></symbol>
+<symbol id="bars" viewBox="0 0 200 240" preserveAspectRatio="xMidYMid slice"><path fill="#3B82F6" d="M24 210v-70h22v70zM56 210V98h22v112zM88 210v-90h22v90zM152 210V60h22v150z"/><path fill="#8B5CF6" d="M120 210V84h22v126z"/></symbol>
+<symbol id="line" viewBox="0 0 200 240" preserveAspectRatio="xMidYMid slice"><path d="M0 60H200M0 120H200M0 180H200" stroke="#374151"/><path d="M0 190L30 160 55 170 85 110 115 130 145 75 170 95 200 45" fill="none" stroke="#3B82F6" stroke-width="3"/></symbol>
+<symbol id="net" viewBox="0 0 200 240" preserveAspectRatio="xMidYMid slice"><path d="M40 60L100 90 40 130 100 160 40 200M40 60L100 160 160 120 100 90 40 200" fill="none" stroke="#4B5563"/><g fill="#8B5CF6"><circle cx="40" cy="60" r="8"/><circle cx="40" cy="130" r="8"/><circle cx="40" cy="200" r="8"/></g><g fill="#3B82F6"><circle cx="100" cy="90" r="9"/><circle cx="100" cy="160" r="9"/><circle cx="160" cy="120" r="11"/></g></symbol>
+<symbol id="sql" viewBox="0 0 200 240" preserveAspectRatio="xMidYMid slice"><g fill="#F9FAFB" font-family="monospace" font-size="13"><text x="24" y="80" fill="#3B82F6">SELECT</text><text x="40" y="102">product,</text><text x="40" y="124">SUM(revenue)</text><text x="24" y="146" fill="#3B82F6">FROM</text><text x="72" y="146">sales</text><text x="24" y="168" fill="#8B5CF6">GROUP BY</text><text x="96" y="168">product;</text></g></symbol>
+</svg>
+
+<header class="wrap">
+<a class="brand" href="#top">Laxmi Sharma</a>
+<nav id="nav" aria-label="Main"><a class="link" href="#about">About</a><a class="link" href="#skills">Skills</a><a class="link" href="#projects">Projects</a><a class="link" href="#interests">Interests</a><a class="link" href="#contact">Contact</a></nav>
+<a class="top-contact link" href="#contact">Contact</a>
+<button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+</header>
+<main id="top">
+<div class="wrap hero">
+<h1>Laxmi Sharma</h1>
+<p class="role">Data Analyst | Python &amp; AI/ML Enthusiast</p>
+<p class="muted">Learning Today. Building Tomorrow. Exploring the World of Data &amp; AI.</p>
+</div>
+<div class="strip" aria-hidden="true"><svg><use href="#scatter"/></svg><svg><use href="#sql"/></svg><svg><use href="#bars"/></svg><svg><use href="#net"/></svg><svg><use href="#line"/></svg></div>
+<div class="wrap sec"><p class="statement">I'm an enthusiastic learner exploring the world of data analytics and artificial intelligence, building practical projects and developing skills to solve real-world problems through data.</p></div>
+
+<section id="about" class="alt"><div class="wrap sec cols">
+<div><h2>About me</h2>
+<p>Hi! I'm Laxmi Sharma, an aspiring Data Analyst with a strong interest in technology, programming, and artificial intelligence.</p>
+<p>I'm currently building my technical foundation in Python, SQL, Statistics, Data Analytics, and Machine Learning. I believe the best way to learn technology is by applying it, which is why I'm continuously working on hands-on projects and experimenting with real-world datasets.</p>
+<p>Although I'm at the beginning of my professional journey, I'm passionate about learning, solving problems, and turning theoretical knowledge into practical solutions. My goal is to grow into a skilled data professional who can create meaningful impact through data-driven thinking.</p></div>
+<div class="photo"><img src="WhatsApp Image 2026-12-27 at 9.47.02 PM.jpeg" alt="Laxmi Sharma"></div>
+</div></section>
+
+<section id="skills" class="wrap sec"><h2>Skills and interests in practice</h2>
+<p class="muted" style="margin-bottom:48px">Currently learning and building practical capabilities in the following areas.</p>
+<div class="skill" data-stage="0"><h3>Data Analytics</h3><p class="muted">Exploring datasets, identifying patterns, performing exploratory data analysis, and communicating insights.</p></div>
+<div class="skill" data-stage="1"><h3>Python Programming</h3><p class="muted">Learning Python fundamentals, data structures, Pandas, NumPy, and data visualization.</p></div>
+<div class="skill" data-stage="2"><h3>SQL &amp; Database Management</h3><p class="muted">Practicing SQL queries, joins, aggregations, subqueries, and database operations.</p></div>
+<div class="skill" data-stage="0"><h3>Machine Learning</h3><p class="muted">Exploring supervised and unsupervised learning, model building, and evaluation.</p></div>
+<div class="skill" data-stage="1"><h3>Generative AI</h3><p class="muted">Learning about large language models, prompt engineering, and AI-powered applications.</p></div>
+</section>
+
+<section id="projects" aria-label="Projects">
+<article class="project"><svg aria-hidden="true"><use href="#bars"/></svg><div><span class="tag">Sample project</span><h3>Exploratory data analysis: sales dataset</h3><p>Trends and purchasing patterns with Python.</p><button aria-expanded="false">Details</button><div class="more"><div><p><b>What I did:</b> Used Python, Pandas, and Matplotlib to explore a sample sales dataset, identify trends, and understand customer purchasing patterns.</p><p><b>Key learning:</b> Data cleaning, exploratory data analysis, data visualization, and extracting insights.</p><p data-link="project1">[View Project on GitHub]</p></div></div></div></article>
+<article class="project"><svg aria-hidden="true"><use href="#sql"/></svg><div><span class="tag">Sample project</span><h3>SQL business insights</h3><p>Revenue, customers and products through queries.</p><button aria-expanded="false">Details</button><div class="more"><div><p><b>What I did:</b> Practiced SQL queries on a sample business database to analyze revenue, customer activity, and product performance.</p><p><b>Key learning:</b> SQL joins, GROUP BY, aggregate functions, subqueries, and analytical thinking.</p><p data-link="project2">[View Project on GitHub]</p></div></div></div></article>
+<article class="project"><svg aria-hidden="true"><use href="#net"/></svg><div><span class="tag">Sample project</span><h3>Student performance prediction</h3><p>A beginner-level machine learning model.</p><button aria-expanded="false">Details</button><div class="more"><div><p><b>What I did:</b> Built a beginner-level machine learning project to explore how different factors influence student performance using a sample dataset.</p><p><b>Key learning:</b> Data preprocessing, feature selection, model training, and model evaluation.</p><p data-link="project3">[View Project on GitHub]</p></div></div></div></article>
+</section>
+
+<section id="interests" class="wrap sec"><h2>Personal interests</h2><ul class="interests">
+<li>Exploring new technologies and tools.</li><li>Solving analytical and logical problems.</li><li>Building small projects to strengthen practical knowledge.</li><li>Learning about artificial intelligence and emerging technologies.</li><li>Sharing my learning journey with the tech community.</li></ul></section>
+
+<section class="alt"><div class="wrap sec"><h2>Testimonials</h2><p class="muted">This section will be updated when genuine feedback from mentors, collaborators, or project partners becomes available.</p></div></section>
+
+<section id="contact" class="wrap sec"><h2>Get in touch</h2>
+<a class="mail link" href="mailto:laxmipbt3456@gmail.com">laxmipbt3456@gmail.com</a>
+<button id="copy">Copy email</button> <span id="status" role="status"></span>
+<div class="social"><span data-link="linkedin">LinkedIn: [Add LinkedIn Profile]</span><span data-link="github">GitHub: [Add GitHub Profile]</span><span data-link="portfolio">Portfolio: [Add Portfolio URL]</span></div>
+</section>
+</main>
+<footer class="wrap">Laxmi Sharma</footer>
+
+<script>
+/* ADD YOUR LINKS HERE: paste full URLs (https://...) between the quotes. */
+const LINKS = {
+  linkedin: "",
+  github: "",
+  portfolio: "",
+  project1: "",
+  project2: "",
+  project3: ""
+};
+const LABELS = {linkedin:"LinkedIn",github:"GitHub",portfolio:"Portfolio",project1:"View project on GitHub",project2:"View project on GitHub",project3:"View project on GitHub"};
+document.querySelectorAll("[data-link]").forEach(el => {
+  const key = el.dataset.link;
+  if (!LINKS[key]) return;
+  const a = Object.assign(document.createElement("a"), {href:LINKS[key], target:"_blank", rel:"noopener", className:"link", textContent:LABELS[key]});
+  el.replaceChildren(a);
+});
+document.querySelectorAll(".skill").forEach(s => {
+  const items = ["Exploring","Learning","Practising"].map((t,i) => `<li${i == s.dataset.stage ? ' aria-current="true"' : ""}>${t}</li>`);
+  s.insertAdjacentHTML("beforeend", `<ul class="stage" aria-label="Current stage">${items.join("")}</ul>`);
+});
+document.querySelectorAll(".project button").forEach(b => b.onclick = () => {
+  const open = b.closest(".project").classList.toggle("open");
+  b.setAttribute("aria-expanded", open);
+  b.textContent = open ? "Close" : "Details";
+});
+const menu = document.getElementById("menu"), nav = document.getElementById("nav");
+function setMenu(open){
+  nav.classList.toggle("show", open);
+  menu.setAttribute("aria-expanded", open);
+  menu.textContent = open ? "Close" : "Menu";
+  document.body.style.overflow = open ? "hidden" : "";
+}
+menu.onclick = () => setMenu(!nav.classList.contains("show"));
+nav.onclick = e => { if (e.target.closest("a")) setMenu(false); };
+addEventListener("keydown", e => { if (e.key === "Escape") setMenu(false); });
+document.getElementById("copy").onclick = async () => {
+  const status = document.getElementById("status");
+  try { await navigator.clipboard.writeText("laxmipbt3456@gmail.com"); status.textContent = "Email copied"; }
+  catch { status.textContent = "Couldn't copy. Please select the address above."; }
+};
+</script>
+</body>
+</html>
+
